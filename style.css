@@ -1,0 +1,74 @@
+/* --- STYLE CORRIGÉ POUR LES DOCUMENTS --- */
+
+.doc-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    margin-bottom: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden; /* Empêche tout débordement */
+}
+
+.doc-header {
+    margin-bottom: 15px;
+}
+
+.doc-header h3 {
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.doc-header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    max-width: 500px;
+    margin: 0 auto; /* Centre le paragraphe */
+}
+
+.doc-preview {
+    /* LA CORRECTION EST ICI */
+    width: 100%;       /* Prend toute la largeur disponible du parent */
+    max-width: 800px;  /* Mais ne dépasse pas 800px sur les grands écrans */
+    height: auto;      /* Garde les proportions */
+    display: block;
+    margin: 20px auto; 
+    border-radius: 8px;
+    border: 2px solid #334155;
+    transition: transform 0.3s ease;
+}
+
+.doc-preview:hover {
+    transform: scale(1.01);
+    border-color: var(--accent);
+}
+
+.download-link {
+    margin-top: 15px;
+    display: inline-block;
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.download-link:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* Style pour ton bloc de formation spécifique */
+.formation-cisco { 
+    background-color: white; /* Comme sur ta photo */
+    color: #333;            /* Texte sombre pour être lisible sur blanc */
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-sizing: border-box;
+    width: 100%;
+}

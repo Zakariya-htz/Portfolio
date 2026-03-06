@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Admin Systèmes & Réseaux</title>
+    <link rel="icon" type="image/png" href="Logo2.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS : Design moderne et sombre */
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background-color: rgba(15, 23, 42, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Sections générales */
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Header / Hero Section */
+        #accueil {
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        #accueil h1 {
+            font-size: 3rem;
+        }
+
+        .terminal-text {
+            color: #4ade80; /* Vert style terminal */
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+/* Nouveaux styles pour les boutons et documents */
+        .btn-outline {
+            background-color: transparent;
+            color: var(--accent);
+            border: 2px solid var(--accent);
+        }
+        
+        .btn-outline:hover {
+            background-color: rgba(56, 189, 248, 0.1);
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .doc-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .doc-link:hover {
+            text-decoration: underline;
+        }
+        /* Grilles (Compétences & Projets) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--text-main);
+        }
+
+        .tag {
+            display: inline-block;
+            background: #334155;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            margin: 5px 5px 0 0;
+            color: var(--accent);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--card-bg);
+            margin-top: 50px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#profil">Mon Profil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+         <a href="#resultats">Mes Résultats</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="accueil">
+        <h1>Bonjour, je m'appelle Heintz Zakariya et je vous propose mon Portfolio</h1>
+        <p class="terminal-text" id="typewriter">></p>
+        <p style="margin-bottom: 30px; color: var(--text-muted); max-width: 600px; margin-left: auto; margin-right: auto;">
+            Actuellement en développement informatique, je me réoriente vers Administrateur systèmes et réseaux (bac+2 avec la 3ème année en option que je compte faire) au sein du CESI. 
+            Je recherche une alternance pour mettre à profit ma double compétence : l'infrastructure et l'automatisation.
+        </p>
+       
+        <div class="btn-container">
+            <a href="#contact" class="btn">Me recruter en alternance</a>
+        </div>
+    </section>
+
+    <section id="profil">
+        <h2>Mon Profil</h2>
+        <p>
+            Passionné par l'informatique depuis toujours, j'ai d'abord consolidé mes bases en développement (logique algorithmique, code propre, versioning). Aujourd'hui, je souhaite appliquer ces compétences à l'infrastructure IT. Mon objectif : déployer, sécuriser et automatiser les systèmes et réseaux de demain.
+        </p>
+    </section>
+
+    <section id="competences">
+        <h2>Compétences Techniques</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🐧 Systèmes d'exploitation</h3>
+                <p>Administration et configuration de serveurs.</p>
+                <div>
+                   <span class="tag">Linux (bases : commandes essentielles)</span>
+                    <span class="tag">Gestion utilisateurs</span>
+                    <span class="tag">Permissions fichiers</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>🌐 Réseaux</h3>
+                <p>Compréhension de l'architecture et du routage.</p>
+                <div>
+                    <span class="tag">TCP/IP</span>
+                    <span class="tag">Adresse IP & masque</span>
+                    <span class="tag">DNS (principe)</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>⚙️ Automatisation & Dev</h3>
+                <p>Création d'outils et de scripts pour faciliter l'administration.</p>
+                <div>
+                    <span class="tag">Dual Boot</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">VirtualBox</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">C#</span>
+                    <span class="tag">SQL/MYSQL</span>
+                    <span class="tag">PHP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets">
+        <h2>Projets </h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Application Python - Jeu de Quiz</h3>
+                <p>Développement d'un jeu en Python connecté à une base MySQL avec gestion des niveaux et stockage des scores.</p>
+                <span class="tag">Python</span>
+                <span class="tag">MySQL</span>
+            </div>
+            <div class="card">
+                <h3>Analyse de données Open Data</h3>
+                <p>Importation et traitement de données sous SQLite avec requêtes JOIN, GROUP BY et statistiques.</p>
+                <span class="tag">SQLite</span>
+                <span class="tag">SQL</span>
+            </div>
+        </div>
+    </section>
+<section id="resultats">
+        <h2>Mes Résultats & Bulletins</h2>
+        <p>Pour vous démontrer mon sérieux et ma capacité d'apprentissage rapide dans ma reconversion, voici mes résultats de cette année en développement.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>📈 Bulletin Semestre 1</h3>
+                <p>Moyenne générale : 15/20. Très bons résultats en logique algorithmique (Python),bases de données ainsi qu'en rouage systèmes et réseaux.</p>
+                <a href="Grille_INFDI1_01_26_Zakariya_H.pdf" target="_blank" class="doc-link">👁️ Voir le PDF</a>
+            </div>
+            <div class="card">
+                <h3>🏆 Relevé de notes - Projets</h3>
+                <p>Notes obtenues lors des soutenances de projets pratiques et individuels et colléctifs.</p>
+                <a href="Tous mes resultats.pdf" target="_blank" class="doc-link">👁️ Voir l'image</a>
+            </div>
+        </div>
+    </section>
+    <section id="cisco-training">
+    <h2>Formation Cisco - Système & Réseaux</h2>
+    <p>Je fait une formation complémentaire axée sur l'administration des équipements réseaux (Switching, Routing, VLANs) sur Cisco qui pourra me permettre de maîtriser les technologies de réseau modernes.</p>
+    
+   <div class="doc-container">
+        <img src="Formation Cisco.png" class="doc-preview" alt="Certificat Cisco">
+        <a href="Formation Cisco.png" target="_blank" class="download-link">🔍 Voir en plein écran</a>
+    </div>
+</section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Je suis activement à la recherche d'une alternance de 2 ans à partir de septembre 2026 ( le rythme de l'alternance sera 1 semaine à l'école et 3 semaines en entreprise).</p>
+        <br>
+        <p>📧 Email : <a href="mailto:Zakariya.htz@gmail.com" style="color: var(--accent);">Zakariya.htz@gmail.com</a></p>
+        <p>💼 LinkedIn : <a href="https://www.linkedin.com/in/zakariya-heintz-41a449383" style="color: var(--accent);">Mon Profil</a></p>
+        <p> Téléphone : <a href="tel:+33619578327" style="color: var(--accent);">+33 6 19 57 83 27</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Heintz Zakariya | Codé à la main avec passion.</p>
+    </footer>
+
+    <script>
+        // JS : Effet machine à écrire pour le côté "Terminal/Dev"
+        const textToType = " futur_admin_sys_res --mode=alternance";
+        let index = 0;
+        const speed = 100;
+
+        function typeWriter() {
+            if (index < textToType.length) {
+                document.getElementById("typewriter").innerHTML += textToType.charAt(index);
+                index++;
+                setTimeout(typeWriter, speed);
+            }
+        }
+
+        // Lancement de l'animation au chargement de la page
+        window.onload = function() {
+            typeWriter();
+        };
+    </script>
+</body>
+</html>
